@@ -1,114 +1,81 @@
-
-
+<!-- ─────────────────────────────────────────────────────────────
+     BANNER — to use your own image: upload it as assets/banner.jpg
+     (any wide image, ~1400-1600px). The filename is all that matters.
+     ───────────────────────────────────────────────────────────── -->
 <div align="center">
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · gautam-shukla</sub></p>
-<h1>Gautam G. Shukla</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Computer Science Engineering Student @ Manipal University Jaipur | Cyber Security Enthusiast |</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in Jaipur · Building at Manipal University Jaipur</sub></p>
-<p><a href="https://github.com/gautam-shukla">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/75198052?u=edff3682c5f9d2fc2831a2890b81e5aea68abbf9&amp;v=4" width="180" alt="Gautam G. Shukla GitHub avatar" />
-</td>
-</tr>
-</table>
+  <img src="assets/banner.jpg" width="100%" alt="Patrick Jane — full-stack developer"/>
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+<br/>
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · HTML · TypeScript · Python</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>4 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>62 contributions · 13 active days</p></td>
-</tr>
-</table>
+<div align="center">
+  <img src="assets/plate-who.svg" width="100%" alt="Who am I"/>
+</div>
 
-<p><sub>Computer Science Engineering Student @ Manipal University Jaipur | Cyber Security Enthusiast |</sub></p>
+<img align="right" src="assets/jane-teacup.webp" width="380" alt=""/>
 
-<h2>Proof at a glance</h2>
+**Full-stack developer, based in Cairo.** I build AI products end to end — the model calls, the interface, the deploy.
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>4</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>62</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+Most of what I ship is for Arabic-speaking users, because most AI tools still aren't built for them.
 
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=gautam-shukla"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=gautam-shukla&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75198052%3Fu%3Dedff3682c5f9d2fc2831a2890b81e5aea68abbf9%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=gautam-shukla&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75198052%3Fu%3Dedff3682c5f9d2fc2831a2890b81e5aea68abbf9%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Gautam G. Shukla GitHub proof metrics" />
-</picture></a>
-</p>
+I like software that runs on your machine, works without an account, and keeps working when the internet doesn't. If it needs a manual, it isn't finished.
 
-<h2>Selected work</h2>
+<br clear="all"/>
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=gautam-shukla&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75198052%3Fu%3Dedff3682c5f9d2fc2831a2890b81e5aea68abbf9%26v%3D4&repos=gautam-shukla%2FAISC-pacman&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=gautam-shukla&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75198052%3Fu%3Dedff3682c5f9d2fc2831a2890b81e5aea68abbf9%26v%3D4&repos=gautam-shukla%2FAISC-pacman&v=recruiter-projects-1&mode=dark" width="100%" alt="Gautam G. Shukla selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/gautam-shukla/AISC-pacman">AISC-pacman</a></h3>
-<p>A selected public project.</p>
-<p><sub>Python · ⭐ 0 · 🍴 1</sub></p>
-<p><a href="https://github.com/gautam-shukla/AISC-pacman">Read the repository →</a></p>
-</td>
-</tr>
-</table>
+<img src="assets/scribble-divider.svg" width="100%" alt=""/>
 
-<table width="100%">
-<tr>
+<img src="assets/quote.svg" width="100%" alt="I'm not a psychic. I just pay attention."/>
 
-</tr>
-</table>
+<br/>
 
-<h2>Technical toolkit</h2>
+<div align="center">
+  <img src="assets/plate-tools.svg" width="100%" alt="What I work with"/>
+</div>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=gautam-shukla&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75198052%3Fu%3Dedff3682c5f9d2fc2831a2890b81e5aea68abbf9%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=gautam-shukla&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75198052%3Fu%3Dedff3682c5f9d2fc2831a2890b81e5aea68abbf9%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Gautam G. Shukla technology stack" />
-</picture>
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,python,tailwind,postgres,supabase,prisma,docker,git,github,vscode,figma,vercel,linux,html,css&theme=dark&perline=9" alt="Stack"/>
 </p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>71% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>16% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>8% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>3% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>1% of public code</sub></td>
-</tr>
-</table>
-
-<h2>Consistency signal</h2>
+<div align="center">
+  <img src="assets/plate-contrib.svg" width="100%" alt="Contributions"/>
+</div>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=gautam-shukla&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75198052%3Fu%3Dedff3682c5f9d2fc2831a2890b81e5aea68abbf9%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=gautam-shukla&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75198052%3Fu%3Dedff3682c5f9d2fc2831a2890b81e5aea68abbf9%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Gautam G. Shukla contribution activity" />
-</picture>
+  <img width="100%" src="assets/contrib.svg" alt="Contribution activity"/>
 </p>
 
-<hr />
+<div align="center">
+  <img src="assets/plate-stats.svg" width="100%" alt="Numbers"/>
+</div>
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/gautam-shukla">GitHub</a></td>
-</tr>
-</table>
+<p align="center">
+  <img width="100%" src="assets/stats.svg" alt="GitHub statistics"/>
+</p>
 
-<p align="center"><sub>Gautam G. Shukla · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=gautam-shukla">GitSkins</a></sub></p>
+<img src="assets/scribble-divider.svg" width="100%" alt=""/>
+
+<div align="center">
+  <img src="assets/plate-links.svg" width="100%" alt="Find me"/>
+</div>
+
+<div align="center">
+  <img src="assets/scribble-arrow.svg" width="240" alt=""/>
+</div>
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/patrick-jane"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"/></a>
+&nbsp;&nbsp;
+<a href="https://www.instagram.com/pat_jane_div/"><img src="assets/btn-instagram.svg" height="46" alt="Instagram"/></a>
+&nbsp;&nbsp;
+<a href="mailto:abeehameed58@gmail.com"><img src="assets/btn-email.svg" height="46" alt="Email"/></a>
+
+<br/><br/>
+
+<img src="assets/pixel-me.webp" width="120" alt=""/>
+
+<br/>
+
+<sub>© Patrick Jane · Cairo, Egypt</sub>
+
+</div>
