@@ -1,9 +1,14 @@
 name: Refresh profile stats
 
 on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "assets/stats.svg"
+      - "assets/contrib.svg"
   schedule:
-    # every 5 hours: 00:00, 05:00, 10:00, 15:00, 20:00 UTC
-    - cron: "0 */5 * * *"
+    # every hour so profile stats stay live with activity across GitHub
+    - cron: "0 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -15,6 +20,7 @@ concurrency:
 
 jobs:
   refresh:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
