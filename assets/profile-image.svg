@@ -46,7 +46,7 @@
     <path id="track4" d="M 990 600 A 390 248 0 1 1 210 600 A 390 248 0 1 1 990 600"/>
   </defs>
 
-  <rect width="1200" height="1200" fill="#08090D"/>
+  <!-- <rect width="1200" height="1200" fill="#08090D"/> -->
   <circle cx="600" cy="600" r="430" fill="url(#backdrop)"/>
   <circle cx="600" cy="600" r="265" fill="#F13749" opacity=".12" filter="url(#softGlow)"/>
 
@@ -106,7 +106,7 @@
 
   <circle cx="600" cy="600" r="194" fill="#050609" stroke="#51232B" stroke-width="2"/>
   <circle cx="600" cy="600" r="185" fill="url(#photoBacking)"/>
-  <image href="profile.png" x="426" y="426" width="348" height="348" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip)"/>
+  <image href="assets/gautam-assest.png" x="426" y="426" width="348" height="348" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip)"/> --this is for the image
   <circle cx="600" cy="600" r="176" stroke="#130F13" stroke-width="4"/>
   <circle cx="600" cy="600" r="182" stroke="#FF5260" stroke-opacity=".62" stroke-width="1.5"/>
 </svg>
