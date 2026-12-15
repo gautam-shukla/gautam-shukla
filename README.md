@@ -1,47 +1,113 @@
-<!--
-  Put this file in a public repository named exactly: gautam-shukla
-  GitHub will display it as your profile README.
--->
-
 <div align="center">
 
-# Gautam G. Shukla
-
-### Computer Science Engineering Student · Manipal University Jaipur
-**Cyber Security Enthusiast** · Jaipur, India
-
-[![GitHub](https://img.shields.io/badge/GitHub-@gautam--shukla-e6534b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gautam-shukla)
-[![AISC-pacman](https://img.shields.io/badge/Featured-AISC--pacman-171717?style=for-the-badge&logo=github)](https://github.com/gautam-shukla/AISC-pacman)
-[![Repositories](https://img.shields.io/badge/Repositories-Explore-171717?style=for-the-badge&logo=github)](https://github.com/gautam-shukla?tab=repositories)
-
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · gautam-shukla</sub></p>
+<h1>Gautam G. Shukla</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Computer Science Engineering Student @ Manipal University Jaipur | Cyber Security Enthusiast |</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Jaipur · Building at Manipal University Jaipur</sub></p>
+<p><a href="https://github.com/gautam-shukla">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/75198052?u=edff3682c5f9d2fc2831a2890b81e5aea68abbf9&amp;v=4" width="180" alt="Gautam G. Shukla GitHub avatar" />
+</td>
+</tr>
+</table>
 </div>
 
----
+<h2>What teams can evaluate quickly</h2>
 
-## ▣ About
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · HTML · TypeScript · Python</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>4 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>62 contributions · 13 active days</p></td>
+</tr>
+</table>
 
-I'm a Computer Science Engineering student at Manipal University Jaipur with an interest in cybersecurity and building useful software.
+<p><sub>Computer Science Engineering Student @ Manipal University Jaipur | Cyber Security Enthusiast |</sub></p>
 
-**Stack:** `HTML` · `TypeScript` · `Python`
+<h2>Proof at a glance</h2>
 
-## ▣ Selected repositories
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>4</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>62</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-| Project | Built with | About |
-|:--|:--|:--|
-| [AISC-pacman](https://github.com/gautam-shukla/AISC-pacman) | Python | Open-source Pac-Man project. |
-| [Reel-Manager](https://github.com/gautam-shukla/Reel-Manager) | HTML | Open-source reel management project. |
-| [PhishGuard](https://github.com/gautam-shukla/PhishGuard) | JavaScript | Open-source phishing protection project. |
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=gautam-shukla"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=gautam-shukla&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75198052%3Fu%3Dedff3682c5f9d2fc2831a2890b81e5aea68abbf9%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=gautam-shukla&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75198052%3Fu%3Dedff3682c5f9d2fc2831a2890b81e5aea68abbf9%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Gautam G. Shukla GitHub proof metrics" />
+</picture></a>
+</p>
 
-[Browse all repositories →](https://github.com/gautam-shukla?tab=repositories)
+<h2>Selected work</h2>
 
-## ▣ Contribution activity
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=gautam-shukla&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75198052%3Fu%3Dedff3682c5f9d2fc2831a2890b81e5aea68abbf9%26v%3D4&repos=gautam-shukla%2FAISC-pacman&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=gautam-shukla&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75198052%3Fu%3Dedff3682c5f9d2fc2831a2890b81e5aea68abbf9%26v%3D4&repos=gautam-shukla%2FAISC-pacman&v=recruiter-projects-1&mode=dark" width="100%" alt="Gautam G. Shukla selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/gautam-shukla/AISC-pacman">AISC-pacman</a></h3>
+<p>A selected public project.</p>
+<p><sub>Python · ⭐ 0 · 🍴 1</sub></p>
+<p><a href="https://github.com/gautam-shukla/AISC-pacman">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-[![Gautam's contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=gautam-shukla&bg_color=0d1117&color=e8e0d4&line=e6534b&point=f2b36d&area=true&hide_border=true)](https://github.com/gautam-shukla)
+<table width="100%">
+<tr>
 
----
+</tr>
+</table>
 
-<div align="center">
+<h2>Technical toolkit</h2>
 
-*Thanks for stopping by.*
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=gautam-shukla&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75198052%3Fu%3Dedff3682c5f9d2fc2831a2890b81e5aea68abbf9%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=gautam-shukla&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75198052%3Fu%3Dedff3682c5f9d2fc2831a2890b81e5aea68abbf9%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Gautam G. Shukla technology stack" />
+</picture>
+</p>
 
-</div>
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>71% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>16% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>8% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>3% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>1% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=gautam-shukla&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75198052%3Fu%3Dedff3682c5f9d2fc2831a2890b81e5aea68abbf9%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=gautam-shukla&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F75198052%3Fu%3Dedff3682c5f9d2fc2831a2890b81e5aea68abbf9%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Gautam G. Shukla contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/gautam-shukla">GitHub</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Gautam G. Shukla · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=gautam-shukla">GitSkins</a></sub></p>
