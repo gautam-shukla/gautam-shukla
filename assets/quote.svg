@@ -1,17 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="190" viewBox="0 0 920 190" role="img" aria-label="Always curious, always building">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="190" viewBox="0 0 920 190" role="img" aria-label="Always curious, always building — from systems to security">
   <title>Motto — Always curious, always building</title>
+  <defs>
+    <radialGradient id="quote-glow" cx="86%" cy="50%" r="30%">
+      <stop offset="0%" stop-color="#C1121F" stop-opacity="0.18"/>
+      <stop offset="65%" stop-color="#C1121F" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0A0807" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
   <rect x="0.5" y="0.5" width="919" height="189" fill="#0A0807" stroke="#231A18"/>
+  <rect x="1" y="1" width="918" height="188" fill="url(#quote-glow)"/>
   <rect x="0" y="0" width="3" height="190" fill="#C1121F"/>
 
-  <!-- Crimson scribble ring + GS geometric emblem (replaces Patrick Jane raster) -->
-  <g transform="translate(804, 95)">
-    <path d="M72.7 54.6 L61.6 67.4 L46.8 74.5 L33.5 82.6 L17.3 90.8 L1.0 91.7 L-15.6 89.4 L-30.8 85.2 L-47.6 78.0 L-60.8 69.1 L-69.7 57.4 L-81.2 43.1 L-85.0 28.9 L-90.9 13.0 L-93.8 -3.2 L-91.8 -18.9 L-86.1 -34.4 L-78.8 -50.0 L-65.3 -60.5 L-53.7 -74.5 L-40.1 -81.4 L-24.5 -86.7 L-8.4 -88.9 L8.1 -90.1 L25.0 -87.8 L40.8 -82.9 L55.6 -73.8 L65.1 -63.5 L78.7 -51.0 L84.9 -36.0 L88.3 -20.4 L92.3 -4.3 L89.0 12.5 L89.6 26.7 L82.1 42.2 L70.4 55.5" fill="none" stroke="#C1121F" stroke-width="1.6" stroke-opacity="0.7" stroke-linecap="round" stroke-linejoin="round" transform="scale(0.82)"/>
-    <polygon points="0,-32 28,-16 28,16 0,32 -28,16 -28,-16" fill="#0A0807" stroke="#E8E1D5" stroke-opacity="0.24" stroke-width="1.2"/>
-    <text x="0" y="7" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" fill="#E8E1D5">GS</text>
-  </g>
+  <!-- Subtle corner registration marks -->
+  <path d="M890 16 L904 16 L904 30" fill="none" stroke="#C1121F" stroke-opacity="0.55" stroke-width="1.2"/>
+  <path d="M890 174 L904 174 L904 160" fill="none" stroke="#C1121F" stroke-opacity="0.55" stroke-width="1.2"/>
 
-  <text x="52" y="72" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-style="italic" fill="#E8E1D5">&#8220;Always curious, always building &#8212; from systems to security.&#8221;</text>
-  <text x="52" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="4" fill="#C1121F">GAUTAM G. SHUKLA &#183; MANIPAL UNIVERSITY JAIPUR</text>
-  <line x1="52" y1="136" x2="680" y2="136" stroke="#E8E1D5" stroke-opacity="0.12"/>
-  <text x="52" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.2" fill="#8C8378">Writing clean interfaces, automating workflows, and testing how things hold.</text>
+  <!-- Left editorial quote block (strictly bounded within x=52..650) -->
+  <text x="52" y="56" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-style="italic" fill="#E8E1D5">&#8220;Always curious, always building &#8212;</text>
+  <text x="64" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-style="italic" fill="#E8E1D5">from systems to security.&#8221;</text>
+
+  <text x="52" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="3.5" fill="#C1121F">GAUTAM G. SHUKLA &#183; MANIPAL UNIVERSITY JAIPUR</text>
+  <line x1="52" y1="136" x2="646" y2="136" stroke="#E8E1D5" stroke-opacity="0.12"/>
+  <text x="52" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.8" fill="#8C8378">Writing clean code, automating workflows, and testing how things hold.</text>
+
+  <!-- Vertical separator -->
+  <line x1="686" y1="28" x2="686" y2="162" stroke="#231A18" stroke-width="1"/>
+
+  <!-- Right precision crest emblem -->
+  <g transform="translate(796, 95)">
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#231A18" stroke-width="1"/>
+    <circle cx="0" cy="0" r="50" fill="none" stroke="#C1121F" stroke-opacity="0.42" stroke-width="1.1" stroke-dasharray="3 5"/>
+    <circle cx="0" cy="0" r="40" fill="none" stroke="#E8E1D5" stroke-opacity="0.12" stroke-width="1"/>
+
+    <!-- Cardinal ticks -->
+    <line x1="0" y1="-68" x2="0" y2="-54" stroke="#C1121F" stroke-opacity="0.65" stroke-width="1.2"/>
+    <line x1="0" y1="54" x2="0" y2="68" stroke="#C1121F" stroke-opacity="0.65" stroke-width="1.2"/>
+    <line x1="-68" y1="0" x2="-54" y2="0" stroke="#C1121F" stroke-opacity="0.65" stroke-width="1.2"/>
+    <line x1="54" y1="0" x2="68" y2="0" stroke="#C1121F" stroke-opacity="0.65" stroke-width="1.2"/>
+
+    <!-- Hexagonal shield + monogram -->
+    <polygon points="0,-29 25,-14.5 25,14.5 0,29 -25,14.5 -25,-14.5" fill="#0A0807" stroke="#C1121F" stroke-width="1.5"/>
+    <text x="0" y="7" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic" fill="#E8E1D5">GS</text>
+  </g>
 </svg>
