@@ -1,39 +1,56 @@
 <!-- ─────────────────────────────────────────────────────────────
-     BANNER — to use your own image: upload it as assets/banner.jpg
-     (any wide image, ~1400-1600px). The filename is all that matters.
+     GAUTAM G. SHUKLA — PROFILE README
+     Dark-noir crimson & cream editorial layout.
+     Stats & contribution graph auto-refresh via .github/workflows/refresh-stats.yml
      ───────────────────────────────────────────────────────────── -->
 <div align="center">
-  <img src="assets/banner.jpg" width="100%" alt="Patrick Jane — full-stack developer"/>
+  <img src="assets/banner.svg" width="100%" alt="Gautam G. Shukla — Full-Stack Developer & Cybersecurity Enthusiast"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="assets/plate-who.svg" width="100%" alt="Who am I"/>
+  <img src="assets/plate-who.svg" width="100%" alt="Who Am I"/>
 </div>
 
-<img align="right" src="assets/jane-teacup.webp" width="380" alt=""/>
+<img align="right" src="https://avatars.githubusercontent.com/u/75198052?v=4" width="190" alt="Gautam G. Shukla"/>
 
-**Full-stack developer, based in Cairo.** I build AI products end to end — the model calls, the interface, the deploy.
+**B.Tech CSE undergraduate at Manipal University Jaipur.** I build across the web stack, explore cybersecurity fundamentals, and write code to understand how systems actually work.
 
-Most of what I ship is for Arabic-speaking users, because most AI tools still aren't built for them.
+Right now, I'm focused on **full-stack web development**, **Data Structures & Algorithms** (`Java` + `C++`), **Python automation**, and hands-on **security & AI projects** — while gearing up for hackathons, GSoC, and open-source contributions.
 
-I like software that runs on your machine, works without an account, and keeps working when the internet doesn't. If it needs a manual, it isn't finished.
+Outside the terminal: cinema, books, and staying consistent in the gym.
 
 <br clear="all"/>
 
 <img src="assets/scribble-divider.svg" width="100%" alt=""/>
 
-<img src="assets/quote.svg" width="100%" alt="I'm not a psychic. I just pay attention."/>
+<img src="assets/quote.svg" width="100%" alt="Always curious, always building — from systems to security."/>
 
 <br/>
 
 <div align="center">
-  <img src="assets/plate-tools.svg" width="100%" alt="What I work with"/>
+  <img src="assets/plate-projects.svg" width="100%" alt="What I've Built"/>
 </div>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,python,tailwind,postgres,supabase,prisma,docker,git,github,vscode,figma,vercel,linux,html,css&theme=dark&perline=9" alt="Stack"/>
+  <a href="https://github.com/gautam-shukla/PhishGuard"><img src="assets/card-phishguard.svg" width="49%" alt="PhishGuard — Real-time Phishing Detection"/></a>
+  &nbsp;
+  <a href="https://github.com/gautam-shukla/AISC-pacman"><img src="assets/card-pacman.svg" width="49%" alt="AISC-pacman — Minimax with Alpha-Beta Pruning"/></a>
+  <br/>
+  <a href="https://github.com/gautam-shukla/Reel-Manager"><img src="assets/card-reelmanager.svg" width="49%" alt="Reel-Manager — Visual Reel Organizer"/></a>
+  &nbsp;
+  <a href="https://github.com/gautam-shukla/SyncRGB-Ambient-Light"><img src="assets/card-syncrgb.svg" width="49%" alt="SyncRGB-Ambient-Light — 60 FPS Ambient Light Sync"/></a>
+</p>
+
+<br/>
+
+<div align="center">
+  <img src="assets/plate-tools.svg" width="100%" alt="What I Work With"/>
+</div>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,react,vite,tailwind,html,css,mysql,bash,git,github,vscode&theme=dark&perline=8" alt="Tech Stack"/>
 </p>
 
 <div align="center">
@@ -55,27 +72,29 @@ I like software that runs on your machine, works without an account, and keeps w
 <img src="assets/scribble-divider.svg" width="100%" alt=""/>
 
 <div align="center">
-  <img src="assets/plate-links.svg" width="100%" alt="Find me"/>
+  <img src="assets/plate-links.svg" width="100%" alt="Find Me"/>
 </div>
 
 <div align="center">
-  <img src="assets/scribble-arrow.svg" width="240" alt=""/>
+  <img src="assets/scribble-arrow.svg" width="240" alt="no forms, just say hi"/>
 </div>
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/patrick-jane"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"/></a>
+<a href="https://github.com/gautam-shukla"><img src="assets/btn-github.svg" height="44" alt="GitHub"/></a>
 &nbsp;&nbsp;
-<a href="https://www.instagram.com/pat_jane_div/"><img src="assets/btn-instagram.svg" height="46" alt="Instagram"/></a>
+<a href="https://www.linkedin.com/in/gautam-g-shukla-a82251328/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"/></a>
 &nbsp;&nbsp;
-<a href="mailto:abeehameed58@gmail.com"><img src="assets/btn-email.svg" height="46" alt="Email"/></a>
+<a href="https://www.instagram.com/gautamshukla_/"><img src="assets/btn-instagram.svg" height="44" alt="Instagram"/></a>
+&nbsp;&nbsp;
+<a href="mailto:gautamgshukla717@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email"/></a>
 
 <br/><br/>
 
-<img src="assets/pixel-me.webp" width="120" alt=""/>
+<img src="assets/sigil.svg" width="88" alt="GS"/>
 
 <br/>
 
-<sub>© Patrick Jane · Cairo, Egypt</sub>
+<sub>© Gautam G. Shukla · Jaipur, India</sub>
 
 </div>

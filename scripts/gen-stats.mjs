@@ -9,7 +9,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildContributionGeometry } from './contribution-graph.mjs';
 
-const LOGIN = process.argv[2] || process.env.GH_LOGIN || 'revolover00';
+const LOGIN = process.argv[2] || process.env.GH_LOGIN || 'gautam-shukla';
 const TOKEN = process.env.GITHUB_TOKEN;
 if (!TOKEN) { console.error('GITHUB_TOKEN is required'); process.exit(1); }
 

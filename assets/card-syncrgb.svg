@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="164" viewBox="0 0 448 164" role="img" aria-label="SyncRGB-Ambient-Light — 60 FPS Screen Color Sync">
+  <title>SyncRGB-Ambient-Light</title>
+  <rect x="0.5" y="0.5" width="447" height="163" fill="#0A0807" stroke="#231A18"/>
+  <rect x="0" y="0" width="448" height="3" fill="#C1121F"/>
+  <text x="26" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="3" fill="#C1121F">04 // REAL-TIME UTILITY</text>
+  <text x="422" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="2" fill="#8C8378">PYTHON</text>
+  <text x="26" y="70" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#E8E1D5">SyncRGB-Ambient-Light</text>
+  <text x="26" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8C8378">Real-time screen color sync turning your phone</text>
+  <text x="26" y="116" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8C8378">into ambient lighting at 60 FPS, low latency.</text>
+  <line x1="26" y1="132" x2="422" y2="132" stroke="#231A18"/>
+  <text x="26" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="2" fill="#8C8378">60 FPS · LOW LATENCY · FORK</text>
+  <text x="422" y="150" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="2" fill="#C1121F">VIEW REPO &#8594;</text>
+</svg>

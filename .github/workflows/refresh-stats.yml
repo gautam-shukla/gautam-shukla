@@ -32,7 +32,7 @@ jobs:
           # Uses your own PAT if you add one as STATS_TOKEN (optional),
           # otherwise the built-in token — which is enough for public data.
           GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
-          GH_LOGIN: revolover00
+          GH_LOGIN: gautam-shukla
 
       - name: Commit if changed
         run: |

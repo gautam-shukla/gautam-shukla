@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" role="img" aria-label="Gautam G. Shukla — Full-Stack Developer &amp; Cybersecurity Enthusiast">
+  <title>Gautam G. Shukla — Profile Banner</title>
+  <defs>
+    <radialGradient id="banner-glow" cx="80%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#C1121F" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#C1121F" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0A0807" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M 46 0 L 0 0 0 46" fill="none" stroke="#231A18" stroke-width="0.75" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="919" height="299" fill="#0A0807" stroke="#231A18"/>
+  <rect x="1" y="1" width="918" height="298" fill="url(#grid)"/>
+  <rect x="1" y="1" width="918" height="298" fill="url(#banner-glow)"/>
+
+  <!-- Corner registration marks -->
+  <path d="M18 30 L18 18 L30 18" fill="none" stroke="#C1121F" stroke-width="1.4"/>
+  <path d="M890 18 L902 18 L902 30" fill="none" stroke="#C1121F" stroke-width="1.4"/>
+  <path d="M18 270 L18 282 L30 282" fill="none" stroke="#C1121F" stroke-width="1.4"/>
+  <path d="M890 282 L902 282 L902 270" fill="none" stroke="#C1121F" stroke-width="1.4"/>
+
+  <!-- Top editorial bar -->
+  <text x="52" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="3.5" fill="#C1121F">DOSSIER // GAUTAM-SHUKLA</text>
+  <text x="868" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="3" fill="#8C8378">JAIPUR · INDIA</text>
+  <line x1="52" y1="62" x2="868" y2="62" stroke="#E8E1D5" stroke-opacity="0.1"/>
+
+  <!-- Right-side geometric emblem (shield + crosshair + code core) -->
+  <g transform="translate(744, 166)">
+    <circle cx="0" cy="0" r="82" fill="none" stroke="#231A18" stroke-width="1"/>
+    <circle cx="0" cy="0" r="64" fill="none" stroke="#C1121F" stroke-opacity="0.32" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#E8E1D5" stroke-opacity="0.14" stroke-width="1"/>
+    <line x1="-94" y1="0" x2="-68" y2="0" stroke="#C1121F" stroke-opacity="0.55" stroke-width="1.2"/>
+    <line x1="68" y1="0" x2="94" y2="0" stroke="#C1121F" stroke-opacity="0.55" stroke-width="1.2"/>
+    <line x1="0" y1="-94" x2="0" y2="-68" stroke="#C1121F" stroke-opacity="0.55" stroke-width="1.2"/>
+    <line x1="0" y1="68" x2="0" y2="94" stroke="#C1121F" stroke-opacity="0.55" stroke-width="1.2"/>
+    <!-- Hexagonal shield -->
+    <polygon points="0,-34 30,-17 30,17 0,34 -30,17 -30,-17" fill="#0A0807" stroke="#C1121F" stroke-width="1.6"/>
+    <text x="0" y="6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="2" fill="#E8E1D5">&lt;/&gt;</text>
+  </g>
+
+  <!-- Main hero typography -->
+  <text x="52" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="4" fill="#C1121F">B.TECH CSE · MANIPAL UNIVERSITY JAIPUR</text>
+  <text x="52" y="164" font-family="Georgia, 'Times New Roman', serif" font-size="52" fill="#E8E1D5">Gautam G. Shukla</text>
+  <rect x="52" y="182" width="64" height="2" fill="#C1121F"/>
+  <text x="52" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.6" fill="#8C8378">Full-Stack Developer  ·  Cybersecurity Enthusiast  ·  Problem Solver</text>
+
+  <!-- Minimal status chips -->
+  <g transform="translate(52, 236)">
+    <rect x="0.5" y="0.5" width="166" height="28" fill="#0A0807" stroke="#231A18"/>
+    <circle cx="15" cy="14.5" r="3" fill="#C1121F"/>
+    <text x="27" y="18.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="2" fill="#E8E1D5">WEB &amp; SYSTEMS</text>
+
+    <rect x="180.5" y="0.5" width="168" height="28" fill="#0A0807" stroke="#231A18"/>
+    <circle cx="195" cy="14.5" r="3" fill="#C1121F"/>
+    <text x="207" y="18.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="2" fill="#E8E1D5">SECURITY &amp; AI</text>
+  </g>
+
+  <rect x="0" y="297" width="920" height="3" fill="#C1121F"/>
+</svg>
