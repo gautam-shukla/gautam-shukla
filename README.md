@@ -1,10 +1,6 @@
 
 
 <div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/header-dark.svg">
-  <img alt="Gautam G. Shukla" src="art/header-light.svg">
-</picture>
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
