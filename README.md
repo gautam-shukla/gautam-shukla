@@ -25,7 +25,7 @@ Outside the terminal: cinema, books, and staying consistent in the gym.
 
 <img src="assets/scribble-divider.svg" width="100%" alt=""/>
 
-<img src="assets/quote.svg" width="100%" alt="Always curious, always building — from systems to security."/>
+<img src="assets/motto.svg" width="100%" alt="Always curious, always building — from systems to security."/>
 
 <br/>
 
