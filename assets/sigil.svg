@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Gautam G. Shukla Sigil">
-  <circle cx="60" cy="60" r="48" fill="#0A0807" stroke="#231A18" stroke-width="1.2"/>
-  <circle cx="60" cy="60" r="40" fill="none" stroke="#C1121F" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 5"/>
-  <polygon points="60,26 89,43 89,77 60,94 31,77 31,43" fill="#0A0807" stroke="#C1121F" stroke-width="1.5"/>
-  <text x="60" y="67" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" fill="#E8E1D5">GS</text>
+  <circle cx="60" cy="60" r="48" fill="#0A0807" stroke="#1C2541" stroke-width="1.2"/>
+  <circle cx="60" cy="60" r="40" fill="none" stroke="#00B4D8" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 5"/>
+  <polygon points="60,26 89,43 89,77 60,94 31,77 31,43" fill="#0A0807" stroke="#00B4D8" stroke-width="1.5"/>
+  <text x="60" y="67" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" fill="#E0FBFC">GS</text>
 </svg>

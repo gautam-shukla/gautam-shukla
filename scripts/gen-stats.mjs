@@ -8,12 +8,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildContributionGeometry } from './contribution-graph.mjs';
+import { loadTheme } from './theme.mjs';
 
 const LOGIN = process.argv[2] || process.env.GH_LOGIN || 'gautam-shukla';
 const TOKEN = process.env.GITHUB_TOKEN;
 if (!TOKEN) { console.error('GITHUB_TOKEN is required'); process.exit(1); }
 
-const RED = '#C1121F', CREAM = '#E8E1D5', MUTED = '#8C8378', BG = '#0A0807', LINE = '#231A18';
+const { colors } = loadTheme();
 const SERIF = "Georgia, 'Times New Roman', serif";
 const MONO = 'ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
 
@@ -77,15 +78,15 @@ const cells = [
 const SW = 920, SH = 168, cw = SW / cells.length;
 const statsSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="${SW}" height="${SH}" viewBox="0 0 ${SW} ${SH}" role="img" aria-label="GitHub statistics">
   <title>GitHub statistics</title>
-  <rect x="0.5" y="0.5" width="${SW - 1}" height="${SH - 1}" fill="${BG}" stroke="${LINE}"/>
+  <rect x="0.5" y="0.5" width="${SW - 1}" height="${SH - 1}" fill="${colors['stats.background']}" stroke="${colors['stats.border']}"/>
   ${cells.map((c, i) => `
   <g>
-    <text x="${cw * i + cw / 2}" y="46" text-anchor="middle" font-family="${MONO}" font-size="9.5" letter-spacing="3" fill="${RED}">${c[0]}</text>
-    <text x="${cw * i + cw / 2}" y="108" text-anchor="middle" font-family="${SERIF}" font-size="46" fill="${CREAM}">${c[1]}</text>
-    ${i ? `<line x1="${cw * i}" y1="34" x2="${cw * i}" y2="134" stroke="${LINE}"/>` : ''}
+    <text x="${cw * i + cw / 2}" y="46" text-anchor="middle" font-family="${MONO}" font-size="9.5" letter-spacing="3" fill="${colors['stats.label']}">${c[0]}</text>
+    <text x="${cw * i + cw / 2}" y="108" text-anchor="middle" font-family="${SERIF}" font-size="46" fill="${colors['stats.value']}">${c[1]}</text>
+    ${i ? `<line x1="${cw * i}" y1="34" x2="${cw * i}" y2="134" stroke="${colors['stats.divider']}"/>` : ''}
   </g>`).join('')}
-  <text x="14" y="${SH - 12}" font-family="${MONO}" font-size="8" letter-spacing="1.6" fill="${MUTED}">UPDATED ${stamp}</text>
-  <rect x="0" y="${SH - 3}" width="${SW}" height="3" fill="${RED}"/>
+  <text x="14" y="${SH - 12}" font-family="${MONO}" font-size="8" letter-spacing="1.6" fill="${colors['stats.stamp']}">UPDATED ${stamp}</text>
+  <rect x="0" y="${SH - 3}" width="${SW}" height="3" fill="${colors['stats.bottomBar']}"/>
 </svg>`;
 
 /* ------------------------------------------------------- contribution graph */
@@ -109,20 +110,20 @@ const contribSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="${GW}" height
   <title>Contribution activity — ${fmt(total)} in the last year</title>
   <defs>
     <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="${RED}" stop-opacity="0.38"/>
-      <stop offset="1" stop-color="${RED}" stop-opacity="0"/>
+      <stop offset="0" stop-color="${colors['contrib.areaStart']}" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="${colors['contrib.areaEnd']}" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="${GW - 1}" height="${GH - 1}" fill="${BG}" stroke="${LINE}"/>
-  <text x="${padL}" y="32" font-family="${MONO}" font-size="10" letter-spacing="4" fill="${RED}">CONTRIBUTION ACTIVITY</text>
-  <text x="${GW - padR}" y="32" text-anchor="end" font-family="${MONO}" font-size="10" letter-spacing="3" fill="${MUTED}">${fmt(total)} IN THE LAST YEAR</text>
-  <text x="${GW - padR}" y="52" text-anchor="end" font-family="${MONO}" font-size="8.5" letter-spacing="2" fill="${MUTED}" fill-opacity="0.8">UPDATED ${stamp}</text>
-  ${[0.25, 0.5, 0.75, 1].map(f => `<line x1="${padL}" y1="${(padT + plotH - f * plotH).toFixed(1)}" x2="${GW - padR}" y2="${(padT + plotH - f * plotH).toFixed(1)}" stroke="${CREAM}" stroke-opacity="0.07"/>`).join('')}
-  <line x1="${padL}" y1="${padT + plotH}" x2="${GW - padR}" y2="${padT + plotH}" stroke="${CREAM}" stroke-opacity="0.2"/>
+  <rect x="0.5" y="0.5" width="${GW - 1}" height="${GH - 1}" fill="${colors['contrib.background']}" stroke="${colors['contrib.border']}"/>
+  <text x="${padL}" y="32" font-family="${MONO}" font-size="10" letter-spacing="4" fill="${colors['contrib.title']}">CONTRIBUTION ACTIVITY</text>
+  <text x="${GW - padR}" y="32" text-anchor="end" font-family="${MONO}" font-size="10" letter-spacing="3" fill="${colors['contrib.subtitle']}">${fmt(total)} IN THE LAST YEAR</text>
+  <text x="${GW - padR}" y="52" text-anchor="end" font-family="${MONO}" font-size="8.5" letter-spacing="2" fill="${colors['contrib.stamp']}" fill-opacity="0.8">UPDATED ${stamp}</text>
+  ${[0.25, 0.5, 0.75, 1].map(f => `<line x1="${padL}" y1="${(padT + plotH - f * plotH).toFixed(1)}" x2="${GW - padR}" y2="${(padT + plotH - f * plotH).toFixed(1)}" stroke="${colors['contrib.gridLine']}" stroke-opacity="0.07"/>`).join('')}
+  <line x1="${padL}" y1="${padT + plotH}" x2="${GW - padR}" y2="${padT + plotH}" stroke="${colors['contrib.axisLine']}" stroke-opacity="0.2"/>
   <path d="${area}" fill="url(#fade)"/>
-  <path d="${line}" fill="none" stroke="${RED}" stroke-width="1.4" stroke-linejoin="round"/>
-  ${months.map(m => `<text x="${x(m.i).toFixed(1)}" y="${GH - 14}" font-family="${MONO}" font-size="9" letter-spacing="1.5" fill="${MUTED}">${m.label}</text>`).join('\n  ')}
-  <rect x="0" y="${GH - 3}" width="${GW}" height="3" fill="${RED}"/>
+  <path d="${line}" fill="none" stroke="${colors['contrib.line']}" stroke-width="1.4" stroke-linejoin="round"/>
+  ${months.map(m => `<text x="${x(m.i).toFixed(1)}" y="${GH - 14}" font-family="${MONO}" font-size="9" letter-spacing="1.5" fill="${colors['contrib.monthLabel']}">${m.label}</text>`).join('\n  ')}
+  <rect x="0" y="${GH - 3}" width="${GW}" height="3" fill="${colors['contrib.bottomBar']}"/>
 </svg>`;
 
 const out = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'assets');

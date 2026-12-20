@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="880" viewBox="160 160 880 880" fill="none">
   <defs>
     <radialGradient id="backdrop" cx="0" cy="0" r="1" gradientTransform="translate(600 600) rotate(90) scale(430)">
-      <stop stop-color="#261014"/>
-      <stop offset=".62" stop-color="#120D11"/>
-      <stop offset="1" stop-color="#08090D" stop-opacity="0"/>
+      <stop stop-color="#0D2B3E"/>
+      <stop offset=".62" stop-color="#0B192C"/>
+      <stop offset="1" stop-color="#060D1A" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="photoBacking" cx="0" cy="0" r="1" gradientTransform="translate(530 500) rotate(55) scale(300)">
-      <stop stop-color="#3A2027"/>
-      <stop offset="1" stop-color="#100D12"/>
+      <stop stop-color="#133C55"/>
+      <stop offset="1" stop-color="#0B132B"/>
     </radialGradient>
     <linearGradient id="orbit" x1="270" y1="420" x2="930" y2="800" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#FF3D4F" stop-opacity=".12"/>
-      <stop offset=".28" stop-color="#FF3548" stop-opacity=".9"/>
-      <stop offset=".7" stop-color="#FF6670" stop-opacity=".5"/>
-      <stop offset="1" stop-color="#FF3548" stop-opacity=".12"/>
+      <stop stop-color="#0096C7" stop-opacity=".12"/>
+      <stop offset=".28" stop-color="#00B4D8" stop-opacity=".9"/>
+      <stop offset=".7" stop-color="#90E0EF" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#00B4D8" stop-opacity=".12"/>
     </linearGradient>
     <linearGradient id="orbitBright" x1="350" y1="300" x2="850" y2="900" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#FF6670" stop-opacity=".18"/>
-      <stop offset=".52" stop-color="#FF3548" stop-opacity=".82"/>
-      <stop offset="1" stop-color="#FF3548" stop-opacity=".14"/>
+      <stop stop-color="#90E0EF" stop-opacity=".18"/>
+      <stop offset=".52" stop-color="#00B4D8" stop-opacity=".82"/>
+      <stop offset="1" stop-color="#00B4D8" stop-opacity=".14"/>
     </linearGradient>
     <filter id="lineGlow" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="2" result="blur"/>
@@ -46,9 +46,9 @@
     <path id="track4" d="M 990 600 A 390 248 0 1 1 210 600 A 390 248 0 1 1 990 600"/>
   </defs>
 
-  <!-- <rect width="1200" height="1200" fill="#08090D"/> -->
+  <!-- <rect width="1200" height="1200" fill="#060D1A"/> -->
   <circle cx="600" cy="600" r="430" fill="url(#backdrop)"/>
-  <circle cx="600" cy="600" r="265" fill="#F13749" opacity=".12" filter="url(#softGlow)"/>
+  <circle cx="600" cy="600" r="265" fill="#00B4D8" opacity=".12" filter="url(#softGlow)"/>
 
   <g opacity=".8" filter="url(#lineGlow)">
     <g transform="rotate(-28 600 600)">
@@ -69,7 +69,7 @@
     </g>
   </g>
 
-  <g filter="url(#redGlow)" fill="#FF7780">
+  <g filter="url(#redGlow)" fill="#CAF0F8">
     <g transform="rotate(-28 600 600)">
       <animateTransform attributeName="transform" type="rotate" from="0 600 600" to="360 600 600" dur="12s" repeatCount="indefinite" additive="sum"/>
       <circle cx="0" cy="0" r="3">
@@ -104,10 +104,10 @@
     </g>
   </g>
 
-  <circle cx="600" cy="600" r="194" fill="#050609" stroke="#51232B" stroke-width="2"/>
+  <circle cx="600" cy="600" r="194" fill="#060D1A" stroke="#1C4966" stroke-width="2"/>
   <circle cx="600" cy="600" r="185" fill="url(#photoBacking)"/>
   <!-- Portrait file referenced cleanly here; scripts/build-profile-image.mjs bundles it for GitHub README rendering -->
   <image href="gautam-asset.png" x="426" y="426" width="348" height="348" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip)"/>
-  <circle cx="600" cy="600" r="176" stroke="#130F13" stroke-width="4"/>
-  <circle cx="600" cy="600" r="182" stroke="#FF5260" stroke-opacity=".62" stroke-width="1.5"/>
+  <circle cx="600" cy="600" r="176" stroke="#0B132B" stroke-width="4"/>
+  <circle cx="600" cy="600" r="182" stroke="#48CAE4" stroke-opacity=".62" stroke-width="1.5"/>
 </svg>

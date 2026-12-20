@@ -33,6 +33,9 @@ jobs:
         with:
           node-version: 20
 
+      - name: Apply theme configuration
+        run: node scripts/apply-theme.mjs --skip-avatar
+
       - name: Regenerate stats + contribution graph
         run: node scripts/gen-stats.mjs
         env:
@@ -50,7 +53,7 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add assets/stats.svg assets/contrib.svg assets/profile-avatar.svg
+          git add assets/*.svg README.md
           if git diff --staged --quiet; then
             echo "Nothing changed — stats are already up to date."
             exit 0

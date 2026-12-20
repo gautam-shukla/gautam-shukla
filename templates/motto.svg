@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="190" viewBox="0 0 920 190" role="img" aria-label="Always curious, always building — from systems to security">
+  <title>Motto — Always curious, always building</title>
+  <defs>
+    <radialGradient id="quote-glow" cx="86%" cy="50%" r="30%">
+      <stop offset="0%" stop-color="{{motto.glow}}" stop-opacity="0.18"/>
+      <stop offset="65%" stop-color="{{motto.glow}}" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="{{motto.glowFade}}" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="919" height="189" fill="{{motto.background}}" stroke="{{motto.border}}"/>
+  <rect x="1" y="1" width="918" height="188" fill="url(#quote-glow)"/>
+  <rect x="0" y="0" width="3" height="190" fill="{{motto.accentBar}}"/>
+
+  <!-- Subtle corner registration marks -->
+  <path d="M890 16 L904 16 L904 30" fill="none" stroke="{{motto.cornerMark}}" stroke-opacity="0.55" stroke-width="1.2"/>
+  <path d="M890 174 L904 174 L904 160" fill="none" stroke="{{motto.cornerMark}}" stroke-opacity="0.55" stroke-width="1.2"/>
+
+  <!-- Left editorial quote block (strictly bounded within x=52..650) -->
+  <text x="52" y="56" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-style="italic" fill="{{motto.quote}}">&#8220;Always curious, always building &#8212;</text>
+  <text x="64" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-style="italic" fill="{{motto.quote}}">from systems to security.&#8221;</text>
+
+  <text x="52" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="3.5" fill="{{motto.attribution}}">GAUTAM G. SHUKLA &#183; MANIPAL UNIVERSITY JAIPUR</text>
+  <line x1="52" y1="136" x2="646" y2="136" stroke="{{motto.divider}}" stroke-opacity="0.12"/>
+  <text x="52" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.8" fill="{{motto.subtitle}}">Writing clean code, automating workflows, and testing how things hold.</text>
+
+  <!-- Vertical separator -->
+  <line x1="686" y1="28" x2="686" y2="162" stroke="{{motto.separator}}" stroke-width="1"/>
+
+  <!-- Right precision crest emblem -->
+  <g transform="translate(796, 95)">
+    <circle cx="0" cy="0" r="60" fill="none" stroke="{{motto.crestRing}}" stroke-width="1"/>
+    <circle cx="0" cy="0" r="50" fill="none" stroke="{{motto.crestAccent}}" stroke-opacity="0.42" stroke-width="1.1" stroke-dasharray="3 5"/>
+    <circle cx="0" cy="0" r="40" fill="none" stroke="{{motto.crestInnerRing}}" stroke-opacity="0.12" stroke-width="1"/>
+
+    <!-- Cardinal ticks -->
+    <line x1="0" y1="-68" x2="0" y2="-54" stroke="{{motto.crestAccent}}" stroke-opacity="0.65" stroke-width="1.2"/>
+    <line x1="0" y1="54" x2="0" y2="68" stroke="{{motto.crestAccent}}" stroke-opacity="0.65" stroke-width="1.2"/>
+    <line x1="-68" y1="0" x2="-54" y2="0" stroke="{{motto.crestAccent}}" stroke-opacity="0.65" stroke-width="1.2"/>
+    <line x1="54" y1="0" x2="68" y2="0" stroke="{{motto.crestAccent}}" stroke-opacity="0.65" stroke-width="1.2"/>
+
+    <!-- Hexagonal shield + monogram -->
+    <polygon points="0,-29 25,-14.5 25,14.5 0,29 -25,14.5 -25,-14.5" fill="{{motto.shieldFill}}" stroke="{{motto.shieldStroke}}" stroke-width="1.5"/>
+    <text x="0" y="7" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic" fill="{{motto.monogram}}">GS</text>
+  </g>
+</svg>

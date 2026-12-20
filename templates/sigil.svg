@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Gautam G. Shukla Sigil">
+  <circle cx="60" cy="60" r="48" fill="{{sigil.background}}" stroke="{{sigil.border}}" stroke-width="1.2"/>
+  <circle cx="60" cy="60" r="40" fill="none" stroke="{{sigil.ring}}" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 5"/>
+  <polygon points="60,26 89,43 89,77 60,94 31,77 31,43" fill="{{sigil.shieldFill}}" stroke="{{sigil.shieldStroke}}" stroke-width="1.5"/>
+  <text x="60" y="67" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" fill="{{sigil.monogram}}">GS</text>
+</svg>

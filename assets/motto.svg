@@ -2,45 +2,45 @@
   <title>Motto — Always curious, always building</title>
   <defs>
     <radialGradient id="quote-glow" cx="86%" cy="50%" r="30%">
-      <stop offset="0%" stop-color="#C1121F" stop-opacity="0.18"/>
-      <stop offset="65%" stop-color="#C1121F" stop-opacity="0.04"/>
+      <stop offset="0%" stop-color="#00B4D8" stop-opacity="0.18"/>
+      <stop offset="65%" stop-color="#00B4D8" stop-opacity="0.04"/>
       <stop offset="100%" stop-color="#0A0807" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
-  <rect x="0.5" y="0.5" width="919" height="189" fill="#0A0807" stroke="#231A18"/>
+  <rect x="0.5" y="0.5" width="919" height="189" fill="#0A0807" stroke="#1C2541"/>
   <rect x="1" y="1" width="918" height="188" fill="url(#quote-glow)"/>
-  <rect x="0" y="0" width="3" height="190" fill="#C1121F"/>
+  <rect x="0" y="0" width="3" height="190" fill="#00B4D8"/>
 
   <!-- Subtle corner registration marks -->
-  <path d="M890 16 L904 16 L904 30" fill="none" stroke="#C1121F" stroke-opacity="0.55" stroke-width="1.2"/>
-  <path d="M890 174 L904 174 L904 160" fill="none" stroke="#C1121F" stroke-opacity="0.55" stroke-width="1.2"/>
+  <path d="M890 16 L904 16 L904 30" fill="none" stroke="#00B4D8" stroke-opacity="0.55" stroke-width="1.2"/>
+  <path d="M890 174 L904 174 L904 160" fill="none" stroke="#00B4D8" stroke-opacity="0.55" stroke-width="1.2"/>
 
   <!-- Left editorial quote block (strictly bounded within x=52..650) -->
-  <text x="52" y="56" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-style="italic" fill="#E8E1D5">&#8220;Always curious, always building &#8212;</text>
-  <text x="64" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-style="italic" fill="#E8E1D5">from systems to security.&#8221;</text>
+  <text x="52" y="56" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-style="italic" fill="#E0FBFC">&#8220;Always curious, always building &#8212;</text>
+  <text x="64" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-style="italic" fill="#E0FBFC">from systems to security.&#8221;</text>
 
-  <text x="52" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="3.5" fill="#C1121F">GAUTAM G. SHUKLA &#183; MANIPAL UNIVERSITY JAIPUR</text>
-  <line x1="52" y1="136" x2="646" y2="136" stroke="#E8E1D5" stroke-opacity="0.12"/>
-  <text x="52" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.8" fill="#8C8378">Writing clean code, automating workflows, and testing how things hold.</text>
+  <text x="52" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="3.5" fill="#00B4D8">GAUTAM G. SHUKLA &#183; MANIPAL UNIVERSITY JAIPUR</text>
+  <line x1="52" y1="136" x2="646" y2="136" stroke="#E0FBFC" stroke-opacity="0.12"/>
+  <text x="52" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.8" fill="#8D99AE">Writing clean code, automating workflows, and testing how things hold.</text>
 
   <!-- Vertical separator -->
-  <line x1="686" y1="28" x2="686" y2="162" stroke="#231A18" stroke-width="1"/>
+  <line x1="686" y1="28" x2="686" y2="162" stroke="#1C2541" stroke-width="1"/>
 
   <!-- Right precision crest emblem -->
   <g transform="translate(796, 95)">
-    <circle cx="0" cy="0" r="60" fill="none" stroke="#231A18" stroke-width="1"/>
-    <circle cx="0" cy="0" r="50" fill="none" stroke="#C1121F" stroke-opacity="0.42" stroke-width="1.1" stroke-dasharray="3 5"/>
-    <circle cx="0" cy="0" r="40" fill="none" stroke="#E8E1D5" stroke-opacity="0.12" stroke-width="1"/>
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#1C2541" stroke-width="1"/>
+    <circle cx="0" cy="0" r="50" fill="none" stroke="#00B4D8" stroke-opacity="0.42" stroke-width="1.1" stroke-dasharray="3 5"/>
+    <circle cx="0" cy="0" r="40" fill="none" stroke="#E0FBFC" stroke-opacity="0.12" stroke-width="1"/>
 
     <!-- Cardinal ticks -->
-    <line x1="0" y1="-68" x2="0" y2="-54" stroke="#C1121F" stroke-opacity="0.65" stroke-width="1.2"/>
-    <line x1="0" y1="54" x2="0" y2="68" stroke="#C1121F" stroke-opacity="0.65" stroke-width="1.2"/>
-    <line x1="-68" y1="0" x2="-54" y2="0" stroke="#C1121F" stroke-opacity="0.65" stroke-width="1.2"/>
-    <line x1="54" y1="0" x2="68" y2="0" stroke="#C1121F" stroke-opacity="0.65" stroke-width="1.2"/>
+    <line x1="0" y1="-68" x2="0" y2="-54" stroke="#00B4D8" stroke-opacity="0.65" stroke-width="1.2"/>
+    <line x1="0" y1="54" x2="0" y2="68" stroke="#00B4D8" stroke-opacity="0.65" stroke-width="1.2"/>
+    <line x1="-68" y1="0" x2="-54" y2="0" stroke="#00B4D8" stroke-opacity="0.65" stroke-width="1.2"/>
+    <line x1="54" y1="0" x2="68" y2="0" stroke="#00B4D8" stroke-opacity="0.65" stroke-width="1.2"/>
 
     <!-- Hexagonal shield + monogram -->
-    <polygon points="0,-29 25,-14.5 25,14.5 0,29 -25,14.5 -25,-14.5" fill="#0A0807" stroke="#C1121F" stroke-width="1.5"/>
-    <text x="0" y="7" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic" fill="#E8E1D5">GS</text>
+    <polygon points="0,-29 25,-14.5 25,14.5 0,29 -25,14.5 -25,-14.5" fill="#0A0807" stroke="#00B4D8" stroke-width="1.5"/>
+    <text x="0" y="7" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic" fill="#E0FBFC">GS</text>
   </g>
 </svg>

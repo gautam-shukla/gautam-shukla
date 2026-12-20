@@ -1,0 +1,141 @@
+{
+  "name": "Cyber Cyan",
+  "description": "Cyber Cyan editorial theme for the GitHub profile README. Edit the core palette below to re-theme the entire repository; component keys inherit via @token references or can be overridden with any hex color.",
+  "colors": {
+    "primary": "#00B4D8",
+    "secondary": "#8D99AE",
+    "background": "#0A0807",
+    "surface": "#0A0807",
+    "text": "#E0FBFC",
+    "textMuted": "#8D99AE",
+    "accent": "#00B4D8",
+    "border": "#1C2541",
+    "divider": "#1C2541",
+    "gridLine": "#1C2541",
+    "glow": "@primary",
+    "glowFade": "@background",
+    "banner": {
+      "background": "@background",
+      "border": "@border",
+      "grid": "@gridLine",
+      "glow": "@glow",
+      "glowFade": "@glowFade",
+      "accent": "@primary",
+      "title": "@text",
+      "subtitle": "@textMuted",
+      "divider": "@text",
+      "emblemRing": "@border",
+      "emblemAccent": "@primary",
+      "emblemInnerRing": "@text",
+      "emblemFill": "@surface",
+      "emblemText": "@text",
+      "badgeBackground": "@surface",
+      "badgeBorder": "@border",
+      "badgeDot": "@primary",
+      "badgeText": "@text",
+      "bottomBar": "@primary"
+    },
+    "plate": {
+      "eyebrow": "@primary",
+      "title": "@text",
+      "rule": "@text",
+      "diamond": "@primary"
+    },
+    "motto": {
+      "background": "@background",
+      "border": "@border",
+      "glow": "@glow",
+      "glowFade": "@glowFade",
+      "accentBar": "@primary",
+      "cornerMark": "@primary",
+      "quote": "@text",
+      "attribution": "@primary",
+      "divider": "@text",
+      "subtitle": "@textMuted",
+      "separator": "@divider",
+      "crestRing": "@border",
+      "crestAccent": "@primary",
+      "crestInnerRing": "@text",
+      "shieldFill": "@surface",
+      "shieldStroke": "@primary",
+      "monogram": "@text"
+    },
+    "card": {
+      "background": "@surface",
+      "border": "@border",
+      "accentBar": "@primary",
+      "eyebrow": "@primary",
+      "language": "@textMuted",
+      "title": "@text",
+      "description": "@textMuted",
+      "divider": "@divider",
+      "tags": "@textMuted",
+      "action": "@primary"
+    },
+    "button": {
+      "background": "@surface",
+      "border": "@primary",
+      "accent": "@primary",
+      "text": "@text"
+    },
+    "scribble": {
+      "stroke": "@primary",
+      "text": "@text"
+    },
+    "sigil": {
+      "background": "@surface",
+      "border": "@border",
+      "ring": "@primary",
+      "shieldFill": "@surface",
+      "shieldStroke": "@primary",
+      "monogram": "@text"
+    },
+    "stats": {
+      "background": "@surface",
+      "border": "@border",
+      "label": "@primary",
+      "value": "@text",
+      "divider": "@divider",
+      "stamp": "@textMuted",
+      "bottomBar": "@primary"
+    },
+    "contrib": {
+      "background": "@surface",
+      "border": "@border",
+      "title": "@primary",
+      "subtitle": "@textMuted",
+      "stamp": "@textMuted",
+      "gridLine": "@text",
+      "axisLine": "@text",
+      "areaStart": "@primary",
+      "areaEnd": "@primary",
+      "line": "@primary",
+      "monthLabel": "@textMuted",
+      "bottomBar": "@primary"
+    },
+    "interactive": {
+      "link": "@primary",
+      "hover": "#48CAE4",
+      "focus": "#90E0EF"
+    },
+    "avatar": {
+      "backdropCenter": "#0D2B3E",
+      "backdropMid": "#0B192C",
+      "backdropEdge": "#060D1A",
+      "photoBackingStart": "#133C55",
+      "photoBackingEnd": "#0B132B",
+      "outerRingFill": "#060D1A",
+      "outerRingStroke": "#1C4966",
+      "innerBezel": "#0B132B",
+      "accentRing": "#48CAE4",
+      "softGlow": "#00B4D8",
+      "orbitStart": "#0096C7",
+      "orbitPrimary": "#00B4D8",
+      "orbitHighlight": "#90E0EF",
+      "particle": "#CAF0F8"
+    }
+  },
+  "external": {
+    "skillIconsTheme": "dark"
+  }
+}
