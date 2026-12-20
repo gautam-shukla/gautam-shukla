@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="160 160 880 880" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="880" viewBox="160 160 880 880" fill="none">
   <defs>
     <radialGradient id="backdrop" cx="0" cy="0" r="1" gradientTransform="translate(600 600) rotate(90) scale(430)">
       <stop stop-color="#261014"/>

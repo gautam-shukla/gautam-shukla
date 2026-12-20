@@ -13,7 +13,10 @@
   <img src="assets/plate-who.svg" width="100%" alt="Who Am I"/>
 </div>
 
-<img align="right" src="assets/profile-image.svg" width="270" alt="Gautam G. Shukla"/>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-avatar.png"/>
+  <img align="right" src="assets/profile-avatar.svg" width="270" height="270" alt="Gautam G. Shukla"/>
+</picture>
 
 **B.Tech CSE undergraduate at Manipal University Jaipur.** I build across the web stack, explore cybersecurity fundamentals, and write code to understand how systems actually work.
 

@@ -41,7 +41,7 @@ function toOptimizedDataUri(filePath) {
   try {
     execFileSync(
       'ffmpeg',
-      ['-y', '-i', filePath, '-vf', "scale='min(700,iw)':-2:flags=lanczos", '-frames:v', '1', '-update', '1', '-q:v', '2', tmpOut],
+      ['-y', '-i', filePath, '-vf', "scale='min(348,iw)':-2:flags=lanczos", '-frames:v', '1', '-update', '1', '-q:v', '2', tmpOut],
       { stdio: 'ignore' },
     );
     const bytes = fs.readFileSync(tmpOut);
