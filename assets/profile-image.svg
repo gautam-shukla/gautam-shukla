@@ -107,7 +107,7 @@
   <circle cx="600" cy="600" r="194" fill="#050609" stroke="#51232B" stroke-width="2"/>
   <circle cx="600" cy="600" r="185" fill="url(#photoBacking)"/>
   <!-- Portrait file referenced cleanly here; scripts/build-profile-image.mjs bundles it for GitHub README rendering -->
-  <image href="E:\Programming\Projects\gautam-shukla-readme\gautam-shukla\assets\gautam-asset.png" x="426" y="426" width="348" height="348" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip)"/>
+  <image href="gautam-asset.png" x="426" y="426" width="348" height="348" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip)"/>
   <circle cx="600" cy="600" r="176" stroke="#130F13" stroke-width="4"/>
   <circle cx="600" cy="600" r="182" stroke="#FF5260" stroke-opacity=".62" stroke-width="1.5"/>
 </svg>
