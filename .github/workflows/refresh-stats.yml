@@ -45,7 +45,27 @@ jobs:
           GH_LOGIN: gautam-shukla
 
       - name: Build self-contained profile avatar SVG
-        run: node scripts/build-profile-image.mjs
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE_SHA: ${{ github.event.before }}
+        run: |
+          set -e
+          should_build=false
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            should_build=true
+          elif ! git diff --quiet HEAD -- assets/profile-image.svg assets/gautam-asset.png; then
+            should_build=true
+          elif [ "$EVENT_NAME" = "push" ] && [ -n "$BEFORE_SHA" ] && [ "$BEFORE_SHA" != "0000000000000000000000000000000000000000" ] && git cat-file -e "$BEFORE_SHA" 2>/dev/null; then
+            if ! git diff --quiet "$BEFORE_SHA" HEAD -- theme.json templates/profile-image.svg assets/gautam-asset.png scripts/build-profile-image.mjs; then
+              should_build=true
+            fi
+          fi
+
+          if [ "$should_build" = true ]; then
+            node scripts/build-profile-image.mjs
+          else
+            echo "Avatar inputs unchanged — skipping profile-avatar.svg rebuild."
+          fi
 
       - name: Commit if changed
         run: |
